@@ -1,0 +1,1 @@
+sshpass -p 'kIpW#LEpo3pQr*' rsync -avz $HOME/tinygrad/ u1591895@uutah_chpc_notchpeak:/scratch/general/vast/u1591895/tinygrad --exclude '.git/' --exclude '.vim-arsync' --exclude 'transfer.sh' --exclude 'tinygrad_env/'

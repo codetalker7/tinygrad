@@ -1,6 +1,4 @@
-# Notes
+# Issue file
 
-- Run tests with `-n12` for speed (e.g. `python -m pytest test/null/test_dtype.py -x -q -n12`)
-- Run `python -m mypy tinygrad/` to typecheck
-- Run `python -m ruff check .` to lint
-- Read `./tinygrad/viz/README` for profiling
+I'm currently working on the issue in `11626.json`. I'm maintaining notes for myself
+in `11626.md`.
